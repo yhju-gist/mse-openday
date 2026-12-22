@@ -16,7 +16,7 @@
    번호 레이블(IBM Plex Mono), 네모 불릿, 체크박스형 선택지. 2026-10-23. */
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
 :root{
- --red:#d1231b;--red2:#b81d16;--ink:#1c1f1f;--ink2:#464a4a;--gray:#7d8281;--line:#cfd1d0;--line2:#e4e6e5;--panel:#f4f5f4;--bg:#fff;
+ --red:#d1231b;--red2:#b81d16;--ink:#1c1f1f;--ink2:#464a4a;--gray:#6b6f6e;--line:#cfd1d0;--line2:#e4e6e5;--panel:#f4f5f4;--bg:#fff;
  --paper:#fff;--white:#fff;--muted:#464a4a;--accent:#d1231b;--blue:#d1231b;--blue-wash:#f4f5f4;--green:#d1231b;
  --sans:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -75,22 +75,22 @@ main{flex:1;min-height:60svh;outline:none}
 
 /* 첫 화면 */
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end;padding-top:60px;padding-bottom:56px}
-.hero .eyebrow{color:rgba(255,255,255,.9);margin-bottom:22px}
+.hero .eyebrow{color:rgba(255,255,255,.97);margin-bottom:22px}
 .hero .eyebrow .dot{background:#fff}
 .hero h1{font-size:clamp(42px,6vw,76px);color:#fff;margin:0 0 22px}
 .hero h1 em{font-style:normal;background:#fff;color:var(--red);padding:0 .14em;margin:0 .02em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero-question{color:#fff}
-.hero .lead{font-size:16px;line-height:1.8;max-width:32em;color:rgba(255,255,255,.95)}
-.hero-audience{font-size:13px;font-weight:500;margin-top:14px;color:rgba(255,255,255,.9)}
+.hero .lead{font-size:16px;line-height:1.8;max-width:32em;color:rgba(255,255,255,.97)}
+.hero-audience{font-size:13px;font-weight:500;margin-top:14px;color:rgba(255,255,255,.97)}
 .cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:30px}
 .hero .primary{background:#fff;color:var(--red);border-color:#fff}
 .hero .primary:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
-.subtle{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:rgba(255,255,255,.85)}
+.subtle{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:rgba(255,255,255,.97)}
 .subtle b{font-weight:600;color:#fff}
 .subtle>span{margin-left:6px}
-.hero-note{font-size:12.5px;margin-top:14px;color:rgba(255,255,255,.75)}
+.hero-note{font-size:12.5px;margin-top:14px;color:rgba(255,255,255,.97)}
 .hero>.artboard{min-width:0;border:1px solid rgba(255,255,255,.45);padding:18px 20px 16px;color:#fff;background:rgba(255,255,255,.04)}
-.art-meta{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:rgba(255,255,255,.85);border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:12px}
+.art-meta{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:rgba(255,255,255,.97);border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:12px}
 .art-meta span:first-child::before{content:"";display:inline-block;width:7px;height:7px;background:#fff;margin-right:9px;vertical-align:middle}
 .science-figure{width:100%;height:auto;margin:10px 0 2px;overflow:visible}
 #science-grid path{stroke:#fff;stroke-opacity:.22}
@@ -103,7 +103,7 @@ main{flex:1;min-height:60svh;outline:none}
 .science-wave{stroke:#fff;stroke-width:1.4}
 .science-wave .wave-axis{stroke:rgba(255,255,255,.4);stroke-width:.6}
 .science-response{fill:rgba(255,255,255,.8);font:9px var(--mono);letter-spacing:.1em}
-.art-bottom{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:rgba(255,255,255,.9);border-top:1px solid rgba(255,255,255,.35);padding-top:12px;line-height:1.6}
+.art-bottom{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:rgba(255,255,255,.97);border-top:1px solid rgba(255,255,255,.35);padding-top:12px;line-height:1.6}
 .rule-row{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);padding:0}
 .rule-item{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:28px 24px 26px 0}
 .rule-item+.rule-item{padding-left:24px;border-left:1px solid var(--line)}
@@ -113,10 +113,10 @@ main{flex:1;min-height:60svh;outline:none}
 
 /* 오픈데이 띠 (첫 화면·결과·다이얼로그) */
 .event-section{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;padding-top:44px;padding-bottom:48px;margin-top:56px}
-.event-section .eyebrow{color:rgba(255,255,255,.85)}
+.event-section .eyebrow{color:rgba(255,255,255,.97)}
 .event-section .eyebrow .dot{background:#fff}
 .event-section h2{font-size:clamp(26px,3vw,36px);color:#fff;margin:14px 0 10px}
-.event-section>div>.event-note{font-size:15px;color:rgba(255,255,255,.9);line-height:1.7;margin-top:6px}
+.event-section>div>.event-note{font-size:15px;color:rgba(255,255,255,.97);line-height:1.7;margin-top:6px}
 .event-info{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
 .event-info strong{display:block;font-size:clamp(30px,4vw,48px);font-weight:900;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .event-info p{font-size:15px;font-weight:500;margin-top:10px}
@@ -125,7 +125,7 @@ main{flex:1;min-height:60svh;outline:none}
 .programs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .programs span{font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.6);padding:4px 10px}
 .programs span+span::before{content:none}
-.event-section .event-note{font-size:13px;line-height:1.7;margin-top:12px;color:rgba(255,255,255,.85)}
+.event-section .event-note{font-size:13px;line-height:1.7;margin-top:12px;color:rgba(255,255,255,.97)}
 .event-actions{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:20px}
 .event-section .event-actions button,.event-section .event-actions a{color:#fff;font-size:14px;min-height:30px;display:inline-flex;align-items:center}
 .event-section .event-actions .primary{text-decoration:none;background:#fff;color:var(--red);border-color:#fff;padding:12px 18px;min-height:46px;font-size:14px}
@@ -180,7 +180,7 @@ main{flex:1;min-height:60svh;outline:none}
 .result-intro .eyebrow{font-family:var(--sans);font-size:13px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--ink2)}
 .result-intro p{font-size:13px;font-weight:500;color:var(--ink2)}
 .result-hero{padding-top:48px;padding-bottom:46px;border:0;border-radius:0;overflow:hidden}
-.result-hero .eyebrow{color:rgba(255,255,255,.9)}
+.result-hero .eyebrow{color:rgba(255,255,255,.97)}
 .result-hero h1{font-size:clamp(34px,5vw,60px);font-weight:900;line-height:1.2;letter-spacing:-.035em;margin:18px 0 18px;max-width:15em;color:#fff}
 .result-deco{position:absolute;right:0;top:-20px;font:500 280px/1.2 var(--mono);letter-spacing:-.08em;color:#fff;opacity:.07;pointer-events:none}
 .field-labels{display:flex;gap:8px;flex-wrap:wrap}
@@ -189,8 +189,8 @@ main{flex:1;min-height:60svh;outline:none}
 .result-description{font-size:16px;line-height:1.85;max-width:36em;margin-top:20px;color:#fff}
 .method-strip{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:baseline;border-top:1px solid rgba(255,255,255,.4);margin-top:28px;padding-top:20px}
 .method-title{font-size:15px;font-weight:700;color:#fff}
-.method-title::before{content:"연구 방식";display:block;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:500;opacity:.85;margin-bottom:4px}
-.method-strip p{font-size:13.5px;line-height:1.7;color:rgba(255,255,255,.95)}
+.method-title::before{content:"연구 방식";display:block;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:500;opacity:.97;margin-bottom:4px}
+.method-strip p{font-size:13.5px;line-height:1.7;color:rgba(255,255,255,.97)}
 .result-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 44px}
 .result-actions .primary,.result-actions .secondary{padding:12px 18px;min-height:46px;font-size:14px;text-decoration:none}
 .result-actions .secondary:hover:not(:disabled){background:var(--panel);color:var(--ink)}
@@ -433,17 +433,17 @@ body{background:#fff}
 
 /* 첫 화면(우리 버전, chatgpt_skin/landing.js 와 함께 사용) */
 .hero-gist{grid-template-columns:1.25fr 1fr;align-items:end}
-.hero .tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.9);margin:0 0 22px}
+.hero .tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.97);margin:0 0 22px}
 .h1-tag{display:inline-block;background:#fff;color:var(--red);font-size:.46em;font-weight:900;letter-spacing:-.02em;line-height:1;padding:.28em .55em .24em;margin-bottom:.35em;vertical-align:baseline}
-.hero-who{font-size:13px;font-weight:500;margin-top:14px;color:rgba(255,255,255,.9)}
+.hero-who{font-size:13px;font-weight:500;margin-top:14px;color:rgba(255,255,255,.97)}
 .hero-aside{border-left:1px solid rgba(255,255,255,.4);padding-left:28px;display:grid;gap:18px;position:relative;align-self:end}
 .lattice{position:absolute;right:-60px;top:-230px;width:420px;height:420px;opacity:.22;pointer-events:none}
 .lattice line{stroke:#fff;stroke-width:1}
 .lattice circle{fill:#fff}
 .hero-aside .row{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;position:relative}
-.hero-aside .row b{font-family:var(--mono);font-size:12px;letter-spacing:.04em;padding-top:5px;opacity:.85;font-weight:500}
+.hero-aside .row b{font-family:var(--mono);font-size:12px;letter-spacing:.04em;padding-top:5px;opacity:.97;font-weight:500}
 .hero-aside .row strong{display:block;font-size:16px;font-weight:700}
-.hero-aside .row span{display:block;font-size:13px;opacity:.85;line-height:1.6;margin-top:2px}
+.hero-aside .row span{display:block;font-size:13px;opacity:.97;line-height:1.6;margin-top:2px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
 .stats>div{padding:30px 24px 28px 0;min-width:0}
 .stats>div+div{padding-left:24px;border-left:1px solid var(--line)}
@@ -481,6 +481,12 @@ body{background:#fff}
 }
 @media(max-width:400px){.hero h1{font-size:38px}}
 
+/* 작은 누르는 곳: 글자 크기는 그대로 두고 닿는 높이만 24px 이상으로 */
+.header-event,.site-footer .text-button,.faculty-links a,.ask-copy,.result-details .text-button,#dialog-content .text-button{display:inline-flex;align-items:center;min-height:24px}
+.curriculum-source a{display:inline-block;padding:3px 0}
+.faculty-tabs button,.curriculum-tabs button,.goal-tabs button{min-width:24px}
+.result-wrap>.event-actions button,.result-wrap>.event-actions a{display:inline-flex;align-items:center;min-height:24px}
+@media(max-width:400px){.header-event{display:none}}
 </style>
 </head>
 <body>
@@ -495,7 +501,7 @@ body{background:#fff}
 const __modules={};
 __modules["content.mjs"]=(()=>{
 const EVENT = {
-  title: '2026 신소재 오픈데이', date: '2026. 11. 06. 금', time: '16:00–20:00',
+  title: '2026 신소재 오픈데이', date: '2026. 11. 06. 금', time: '16:00–20:00', end: '2026-11-06T20:00:00+09:00',
   place: '오룡관 다목적홀', note: '저녁 간담회는 별도 식당에서 진행됩니다.',
   registrationUrl: '', departmentUrl: 'https://mse.gist.ac.kr/mse/',
   facultyUrl: 'https://mse.gist.ac.kr/prog/gsMember/mse/P/DEPT.PROFESSOR/sub05_01_01/list.do',
@@ -1335,7 +1341,9 @@ function artboard(){
  }
  return `<div class="artboard" aria-hidden="true"><div class="art-meta"><span>MATERIALS SCIENCE</span><span>GIST / 2026</span></div><svg class="science-figure" viewBox="0 0 520 520" fill="none"><defs><pattern id="science-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#42607c" stroke-opacity=".18" stroke-width=".7"/></pattern></defs><rect x="0" y="15" width="520" height="430" fill="url(#science-grid)"/><g class="science-corners" stroke="#69829b" stroke-width="1"><path d="M8 46V24H30M490 24H512V46M8 394V416H30M490 416H512V394"/></g><g class="lattice-bonds">${lines.join('')}</g><g class="lattice-atoms">${atoms.join('')}</g><path class="science-leader" d="M245 150V91H336M341 258H410M149 318L106 353H64"/><g class="science-labels"><text x="347" y="96">구조</text><text x="421" y="263">계면</text><text x="20" y="358">조성</text></g><g class="science-wave"><path d="M44 453H476" class="wave-axis"/><path d="M44 453C65 453 73 453 86 453S106 399 122 453S145 507 162 453S184 399 202 453S224 507 242 453S264 399 282 453S304 507 322 453S344 399 362 453S384 507 402 453S425 453 476 453"/></g><text class="science-response" x="44" y="506">MATERIAL RESPONSE</text></svg><div class="art-bottom"><span>구조를 이해하고</span><span>물성을 설계하고</span><span>기능을 만듭니다</span></div></div>`;
 }
-function eventBlock(compact=false){return `<section class="event-section" id="open-day" aria-label="오픈데이 안내"><div><div class="eyebrow"><span class="dot"></span>GIST OPEN DAY / 2026</div><h2>${EVENT.title}</h2>${compact?'':'<p class="event-note">전공부터 연구실까지,<br>궁금한 건 직접 만나 물어봐요.</p>'}</div><div><div class="event-info"><div><strong>${EVENT.date}</strong><p>${EVENT.time} · ${EVENT.place}</p></div>${compact?'':`<button class="secondary" data-action="event">행사 안내 ${arrow}</button>`}</div><div class="programs">${EVENT.programs.map(p=>`<span>${p}</span>`).join('')}</div><p class="event-note">${EVENT.note}</p><div class="event-actions">${EVENT.registrationUrl?`<a class="primary" href="${esc(EVENT.registrationUrl)}" target="_blank" rel="noopener">오픈데이 신청하기 ↗</a>`:''}<button data-action="calendar">내 캘린더에 일정 저장</button><a href="${EVENT.departmentUrl}" target="_blank" rel="noopener">학과 홈페이지 ↗</a></div>${EVENT.registrationUrl?'':'<p class="event-note">참가 신청 방법은 학과 행사 공지를 확인해주세요.</p>'}</div></section>`;}
+// 행사가 끝난 뒤에는 일정 저장·신청 안내를 내리고 지난 행사라고 알린다. 다음 행사 때는 content.mjs 의 EVENT 날짜와 end 만 바꾸면 된다.
+const eventOver=()=>Date.now()>Date.parse(EVENT.end);
+function eventBlock(compact=false){const over=eventOver();return `<section class="event-section" id="open-day" aria-label="오픈데이 안내"><div><div class="eyebrow"><span class="dot"></span>GIST OPEN DAY / 2026</div><h2>${EVENT.title}</h2>${compact||over?'':'<p class="event-note">전공부터 연구실까지,<br>궁금한 건 직접 만나 물어봐요.</p>'}</div><div><div class="event-info"><div><strong>${EVENT.date}</strong><p>${EVENT.time} · ${EVENT.place}</p></div>${compact?'':`<button class="secondary" data-action="event">행사 안내 ${arrow}</button>`}</div><div class="programs">${EVENT.programs.map(p=>`<span>${p}</span>`).join('')}</div><p class="event-note">${over?'지난 행사예요. 다음 행사 소식은 학과 홈페이지에서 확인해주세요.':EVENT.note}</p><div class="event-actions">${EVENT.registrationUrl&&!over?`<a class="primary" href="${esc(EVENT.registrationUrl)}" target="_blank" rel="noopener">오픈데이 신청하기 ↗</a>`:''}${over?'':'<button data-action="calendar">내 캘린더에 일정 저장</button>'}<a href="${EVENT.departmentUrl}" target="_blank" rel="noopener">학과 홈페이지 ↗</a></div>${EVENT.registrationUrl||over?'':'<p class="event-note">참가 신청 방법은 학과 행사 공지를 확인해주세요.</p>'}</div></section>`;}
 // 첫 화면(우리 버전). ChatGPT app.mjs 의 `function landing(){...}` 하나만 이 두 함수로 교체한다.
 // 다른 함수·모듈은 그대로. 사용하는 식별자는 app.mjs 에 이미 있는 것들(main, FIELDS, FACULTY, QUESTIONS, eventBlock, arrow)뿐이다.
 function latticeArt(){
@@ -1351,7 +1359,7 @@ function landing(){
  const stats=[[FIELDS.length,'분야','<b>연구를 만나는 입구.</b> 하나의 연구실이 여러 분야에 걸치기도 합니다.'],[FACULTY.length,'연구실',`<b>전임교원 ${FACULTY.length}명.</b> 내가 고른 주제와 이어지는 연구실을 표시합니다.`],[QUESTIONS.length,'문항','<b>배경 2 + 이야기 4 + 다음 걸음 1.</b> 고른 이야기를 따라 다음 질문이 바뀝니다.'],[1,'분','<b>가벼운 탐색.</b> 적합도나 능력을 판정하지 않습니다. 지금의 관심만 봅니다.']];
  main.innerHTML=`<div class="wrap reveal"><section class="hero hero-gist"><div><p class="tag">전공 탐색 테스트 · 2026</p><h1><span class="h1-tag">신소재</span><br>나는 어떤<br>분야에 끌릴까?</h1><p class="lead">만들고 싶은 것, 더 알고 싶은 것.<br>일곱 번의 선택을 따라<br>나의 관심과 닿는 연구를 만납니다.</p><div class="cta"><button class="primary" data-action="start">테스트 시작 ${arrow}</button><span class="subtle">${QUESTIONS.length} questions · 1 min · 정답 없음</span></div><p class="hero-who">전공 미선언 1학년 우선 · 2~4학년 누구나</p></div><div class="hero-aside" aria-label="테스트에서 알 수 있는 것">${latticeArt()}${rows.map(([k,t,d])=>`<div class="row"><b>${k}</b><div><strong>${t}</strong><span>${d}</span></div></div>`).join('')}</div></section>
  <section class="stats" aria-label="테스트 구성">${stats.map(([n,u,d])=>`<div><p class="num">${n}<small>${u}</small></p><p>${d}</p></div>`).join('')}</section>
- <section class="fields-section" aria-labelledby="fields-title"><span class="section-number">01 — 신소재공학이 다루는 분야</span><div class="fields" id="fields-title">${FIELDS.map((f,i)=>`${f.group&&f.group!==FIELDS[i-1]?.group?`<p class="fgroup">${f.group}</p>`:''}<button class="frow" data-field="${f.id}"><span class="sq" aria-hidden="true"></span><b>${f.name}</b><span class="desc">${f.examples.join(' · ')}</span><span class="arr" aria-hidden="true">↗</span></button>`).join('')}</div><p class="note">응용에서 출발해도, 소재나 원리에서 출발해도 좋아요. 서로 겹치는 탐색의 입구입니다. 교수님 한 분이 보통 서너 분야에 걸쳐 있고, 분야를 누르면 설명과 관련 연구실이 열립니다.</p></section>
+ <section class="fields-section" aria-labelledby="fields-title"><span class="section-number" id="fields-title">01 — 신소재공학이 다루는 분야</span><div class="fields">${FIELDS.map((f,i)=>`${f.group&&f.group!==FIELDS[i-1]?.group?`<p class="fgroup">${f.group}</p>`:''}<button class="frow" data-field="${f.id}"><span class="sq" aria-hidden="true"></span><b>${f.name}</b><span class="desc">${f.examples.join(' · ')}</span><span class="arr" aria-hidden="true">↗</span></button>`).join('')}</div><p class="note">응용에서 출발해도, 소재나 원리에서 출발해도 좋아요. 서로 겹치는 탐색의 입구입니다. 교수님 한 분이 보통 서너 분야에 걸쳐 있고, 분야를 누르면 설명과 관련 연구실이 열립니다.</p></section>
  ${eventBlock()}</div>`;
 }
 function goQuiz(index){questionIndex=index;location.hash=`q/${index+1}`;if(location.hash===`#q/${index+1}`)renderQuestion(index);}
@@ -1447,7 +1455,7 @@ async function imageCard(){
  ctx.fillStyle='#d2231c';ctx.fillRect(0,1035,1080,315);
  ctx.fillStyle='#ffffff';ctx.font='700 34px sans-serif';ctx.fillText(EVENT.title,75,1109);
  ctx.font='26px sans-serif';ctx.fillText(EVENT.date+'  '+EVENT.time,75,1172);ctx.fillText(EVENT.place,75,1217);
- ctx.fillStyle='#ffffff';ctx.font='19px sans-serif';ctx.fillText('전공부터 연구실까지, 직접 만나 물어보세요.',75,1281);
+ ctx.fillStyle='#ffffff';ctx.font='19px sans-serif';if(!eventOver())ctx.fillText('전공부터 연구실까지, 직접 만나 물어보세요.',75,1281);
  const blob=await new Promise(resolve=>c.toBlob(resolve,'image/png'));if(!blob){toast('카드를 저장하지 못했어요. 화면을 캡처해주세요.');return;}
  downloadFile(blob,'GIST_나의_연구취향.png');toast('결과 카드를 이미지로 저장했어요.');
 }
@@ -1473,7 +1481,7 @@ document.addEventListener('click',async e=>{
  else if(action==='calendar')calendar();
  else if(action==='share')shareLink();
  else if(action==='download')await imageCard();
- else if(action==='copy-questions')copy(resultQuestions(currentResult).join('\n'),'질문을 복사했어요. 오픈데이에서 물어보세요.');
+ else if(action==='copy-questions')copy(resultQuestions(currentResult).join('\n'),eventOver()?'질문을 복사했어요.':'질문을 복사했어요. 오픈데이에서 물어보세요.');
 });
 dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();}});
 function route(){
